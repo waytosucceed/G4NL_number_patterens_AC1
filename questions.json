@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Choose the best option for missing numbers:<br> 2, 4, 6, __, __",
+    "options": ["7, 9", "8, 10", "9, 11", "10, 12"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Choose the best option for missing numbers:<br> 3, 6, 9,12, __, __",
+    "options": ["14, 16", "15, 18", "13, 14", "16, 17"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "What is the next number in the following pattern?<br> 100, 90, 80, __",
+    "options": ["75", "70", "60", "85"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "What are the next numbers in the following pattern?<br> 400, 375, 350, ___, ___",
+    "options": ["325, 300", "335, 310", "345, 320", "355, 330"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "What are the next numbers in the following pattern?<br>  33, 30, 27, __, __",
+    "options": ["26, 25", "25, 22", "24, 21", "23, 20"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "State true and false to the following statement.<br> “2, 5, 8, 11 is an addition pattern with rule +3.”",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7",
+    "question": "State true and false to the following statement.<br> “5, 10, 15, 20 and 6, 12, 18, 24 have the same rule.”",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "State true and false to the following statement.<br> “100, 90, 80, 60 has rule –10.”",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "State true and false to the following statement.<br> “30, 20, 10, 0 has rule –15.”",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "State true and false to the following statement.<br> “40, 30, 20, 15 is a subtraction pattern with rule –10.”",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Who is Right?<br> Ben is saying that the rule for pattern 100, 150, 200 is  +50.<br> And Noah is saying that the rule is +100.",
+    "options": ["Ben", "Noah", "Both", "Neither"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Who is Right?<br> Lily is saying that the rule of pattern 10, 20, 30, 40 is +10.<br>And Catherine is saying that the rule of pattern 10, 20, 30, 40 is +20.",
+    "options": ["Lily", "Catherine", "Both", "Neither"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Who is Right?<br> Oliver is saying that the rule of pattern 1,000, 900, 800 is –100.<br>And Henry is saying that the rule is -200.",
+    "options": ["Oliver", "Henry", "Both", "Neither"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Who is Right?<br> Jack is saying that the rule of pattern 60, 50, 40 is –10.<br>And Charlie is saying that the rule of pattern is –5.",
+    "options": ["Jack", "Charlie", "Both", "Neither"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": "What will be the amount in the next compartment?<br><img width='60%' src='./question/1.png'>",
+    "options": ["$25", "$35", "$20", "$10"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q16",
+    "question": "What will be the first number?<br><img width='40%' src='./question/2.png'>",
+    "options": ["62", "64", "66", "67"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q17",
+    "question": "What will be the next number?<br><img width='40%' src='./question/3.png'>",
+    "options": ["30", "31", "32", "33"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q18",
+    "question": "What will be the next number?<br><img width='40%' src='./question/4.png'>",
+    "options": ["240", "70", "140", "150"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q19",
+    "question": "What will be the next number?<br><img width='40%' src='./question/5.png'>",
+    "options": ["70", "71", "81", "91"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20",
+    "question": "What will be the next number?<br><img width='40%' src='./question/6.png'>",
+    "options": ["54", "65", "64", "74"],
+    "correct": 2
+  }
+]
